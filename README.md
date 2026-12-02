@@ -277,27 +277,27 @@ files in the folder are ignored.
 - **The report may contain sensitive details** (hostnames, object names, configuration
   values). Treat generated `dbest_*.html` files as confidential and do not commit them.
 
-## Development & testing
-
-Each implementation ships with its own test suite.
-
-```bash
-# Python (pytest + hypothesis property tests)
-cd python && python -m pip install -r requirements.txt && pytest
-
-# C# / VB.NET (xUnit)
-cd csharp && dotnet test
-cd vbnet  && dotnet test
-
-# PowerShell (Pester)
-cd powershell && pwsh -c "Invoke-Pester ./tests"
-```
-
-The codebase is organized into small, single-responsibility modules —
-`cli_parser`, `db_connector`, `script_discovery`, `script_runner`, `evaluators`,
-`report_generator`, `models` — mirrored across all four languages, which keeps the behavior
-consistent and the tests parallel.
-
+[//]: # (This comment is completely hidden from the output) ## Development & testing
+[//]: # (This comment is completely hidden from the output)
+[//]: # (This comment is completely hidden from the output)Each implementation ships with its own test suite.
+[//]: # (This comment is completely hidden from the output)
+[//]: # (This comment is completely hidden from the output)```bash
+[//]: # (This comment is completely hidden from the output)# Python (pytest + hypothesis property tests)
+[//]: # (This comment is completely hidden from the output)cd dbest-python && python -m pip install -r requirements.txt && pytest
+[//]: # (This comment is completely hidden from the output)
+[//]: # (This comment is completely hidden from the output)# C# / VB.NET (xUnit)
+[//]: # (This comment is completely hidden from the output)cd dbest-linux-x64 && dotnet test
+[//]: # (This comment is completely hidden from the output)cd dbest-win-x64  && dotnet test
+[//]: # (This comment is completely hidden from the output)
+[//]: # (This comment is completely hidden from the output)# PowerShell (Pester)
+[//]: # (This comment is completely hidden from the output)cd dbest-powershell && pwsh -c "Invoke-Pester ./tests"
+[//]: # (This comment is completely hidden from the output)```
+[//]: # (This comment is completely hidden from the output)
+[//]: # (This comment is completely hidden from the output)The codebase is organized into small, single-responsibility modules —
+[//]: # (This comment is completely hidden from the output)`cli_parser`, `db_connector`, `script_discovery`, `script_runner`, `evaluators`,
+[//]: # (This comment is completely hidden from the output)`report_generator`, `models` — mirrored across all four languages, which keeps the behavior
+[//]: # (This comment is completely hidden from the output)consistent and the tests parallel.
+[//]: # (This comment is completely hidden from the output)
 ## Roadmap
 
 - [ ] Expand MongoDB check coverage toward parity with the relational engines
