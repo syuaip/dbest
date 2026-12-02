@@ -277,7 +277,7 @@ files in the folder are ignored.
 - **The report may contain sensitive details** (hostnames, object names, configuration
   values). Treat generated `dbest_*.html` files as confidential and do not commit them.
 
-[//]: # (This comment is completely hidden from the output) ## Development & testing
+<!--- comment ## Development & testing
 [//]: # (This comment is completely hidden from the output)
 [//]: # (This comment is completely hidden from the output)Each implementation ships with its own test suite.
 [//]: # (This comment is completely hidden from the output)
@@ -297,7 +297,7 @@ files in the folder are ignored.
 [//]: # (This comment is completely hidden from the output)`cli_parser`, `db_connector`, `script_discovery`, `script_runner`, `evaluators`,
 [//]: # (This comment is completely hidden from the output)`report_generator`, `models` — mirrored across all four languages, which keeps the behavior
 [//]: # (This comment is completely hidden from the output)consistent and the tests parallel.
-[//]: # (This comment is completely hidden from the output)
+[//]: # (This comment is completely hidden from the output) -->
 ## Roadmap
 
 - [ ] Expand MongoDB check coverage toward parity with the relational engines
