@@ -144,7 +144,7 @@ cd dbest
 ### Python
 
 ```bash
-cd python
+cd dbest-python
 python -m pip install -r requirements.txt
 python dbest.py --dbengine postgres --dbhost <host> --port 5432 --username <user>
 # You will be prompted for the password if --password is omitted.
@@ -153,7 +153,7 @@ python dbest.py --dbengine postgres --dbhost <host> --port 5432 --username <user
 ### C# / .NET 8 (Linux or Windows)
 
 ```bash
-cd csharp
+cd dbest-linux-x64
 dotnet run --project dbbpc -- --dbengine mssql --dbhost <host> --port 1433 --username <user>
 # Or publish a self-contained single-file executable:
 dotnet publish dbbpc -c Release -r linux-x64   --self-contained
@@ -163,14 +163,14 @@ dotnet publish dbbpc -c Release -r win-x64     --self-contained
 ### VB.NET (Windows)
 
 ```bat
-cd vbnet
+cd dbest-win-x64
 dotnet run --project dbbpc -- --dbengine mysql --dbhost <host> --port 3306 --username <user>
 ```
 
 ### PowerShell 7+
 
 ```powershell
-cd powershell
+cd dbest-powershell
 pwsh ./dbest.ps1 -DbEngine oracle -DbHost <host> -Port 1521 -Username <user>
 ```
 
